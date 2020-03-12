@@ -1,4 +1,4 @@
-# A basic decision  problem
+# A basic decision problem and uncertainty
 
 The basic medical decision problem is that given an outcome on a test or biomarker, does that outcome indicate the presence of the targeted illness or not.
 
@@ -82,4 +82,6 @@ SPV<sub>Blue|Urn2</sub> = 0.186 / (0.008 + 0.186) = 0.9578
 
 These Standardized Predictive Values too add up to 1: SPV<sub>Yellow|Urn1</sub> = 1 - SPV<sub>Yellow|Urn2</sub>  
 
-Clearly, these standardized predictive values deviate from the common predictive values and more so when the samples (urns) deviate more in size from each other.
+Clearly, these standardized predictive values deviate from the common predictive values and more so when the samples (urns) deviate more in size from each other. The standardized predictive values are equal to the common predictive values when each urn contains the same amount of balls (that is, when prevalence  is .5).
+
+The standardized predictive values are closely related to the odds. The standardized predictive values are considered as uncertain when they are between .333 and .667. Predictive values lower than .333 "indicate the other urn". In this case, the decision outcomes are the same as when using the common predictive values, but this is not alway the case.
