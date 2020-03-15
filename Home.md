@@ -45,7 +45,8 @@ barplot(t2,beside=T,ylim=c(0,250),xlab="Ball Color",ylab="Frequency",
 legend('top', legend=c('Urn 1', 'Urn 2'), fill = c("white", "black"))
 ```
 
-![](Comparison of two Urens)
+(![Comparing Two Urns](https://github.com/HansLandsheer/UncertainInterval/files/4334447/Two.Urns.pdf))
+
 
 Please note that the choice to define uncertainty in this way is arbitrary (but not unreasonable). These odds for uncertainty indicate that for each of the uncertain outcomes we find at best two out of three patients with the disease (odds = 2) or one of three patients without the disease (odds = .5). In other words, finding at best two True Positives against one False Positive, or two True Negatives against one False Negative is considered as insufficient for decisive medical action.  However, this quantification of uncertainty is not cast in concrete: when costs of effective treatment are low and have no serious side effects, we would mind less for False Positives. Similarly, if we have no effective treatment available and there are little consequences for the patient to be diagnosed falsely with the disease, a False Negative would be less important. In all other cases: ignoring the possibility of uncertain test outcomes most often leads to over treatment.
 
