@@ -44,8 +44,9 @@ barplot(t2,beside=T,ylim=c(0,.5),xlab="Ball Color",ylab="Frequency",
         col=c('white', 'black'),axis.lty="solid")
 legend('top', legend=c('Urn 1', 'Urn 2'), fill = c("white", "black"))
 ```
+![Two Urns](https://user-images.githubusercontent.com/37114265/76705325-85fe5800-66df-11ea-8931-600b1969ac1c.jpeg)
 
-![Two Urns](https://user-images.githubusercontent.com/37114265/76705185-5f8bed00-66de-11ea-86cb-07bcf29f90af.jpeg)
+It is easy to see that the probability that the ball is drawn from Urn 1 is largest when it is a Yellow ball and that the probability that the ball is drawn from Urn 2 is largest it is a Blue ball. It is also easy to see that the probabilities for a Red or a Green ball do not differ much for the two Urns. In other words: the validity of a decision for or against Urn 1 or Urn 2 is low. Please note that small differences may be statistically significant in large samples, but here we consider the correctness or validity of the decision, not statistical significance.
 
 Please note that the choice to define uncertainty in this way is arbitrary (but not unreasonable). These odds for uncertainty indicate that for each of the uncertain outcomes we find at best two out of three patients with the disease (odds = 2) or one of three patients without the disease (odds = .5). In other words, finding at best two True Positives against one False Positive, or two True Negatives against one False Negative is considered as insufficient for decisive medical action.  However, this quantification of uncertainty is not cast in concrete: when costs of effective treatment are low and have no serious side effects, we would mind less for False Positives. Similarly, if we have no effective treatment available and there are little consequences for the patient to be diagnosed falsely with the disease, a False Negative would be less important. In all other cases: ignoring the possibility of uncertain test outcomes most often leads to over treatment.
 
