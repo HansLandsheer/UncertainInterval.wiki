@@ -1,6 +1,6 @@
 # A basic decision problem and uncertainty
 
-The basic medical decision problem is that given an outcome on a test or biomarker, does that outcome indicate the presence of the targeted illness or not.
+The basic medical decision question is: Given an outcome on a test or biomarker, does that outcome indicate the presence of the targeted illness or not?
 
 Let us say we have a test for the presence of of metastatic disease to the liver. The test has 4 different values (1 to 4), and the outcome of the test for a patient is 3.
 
@@ -36,7 +36,7 @@ When a Yellow ball is presented, we conclude that the ball most probably origina
 When a Red ball or a Green ball is presented, we conclude that it is too uncertain to decide whether the ball originates from urn 1 or urn 2.
 When a Blue ball is presented, we conclude that the ball most probably originates from urn 2.
 
-Please note that the choice to define uncertainty in this way is arbitrary (but not unreasonable). These odds for uncertainty indicate that for each of the uncertain outcomes we find at best two out of three patients with the disease (odds = 2) or one of three patients without the disease (odds = .5). In other words, we find two True Positives against one False Positive, or two True Negatives against one False Negative not sufficient for decisive medical action.  However, this quantification of uncertainty is not cast in concrete: when costs of effective treatment are low and have no serious side effects, we would mind less for False Positives. Similarly, if we have no effective treatment available and there are little consequences for the patient to be diagnosed falsely with a disease, a False Negative would be less important. In all other cases: ignoring the possibility of uncertain test outcomes most often leads to over treatment.
+Please note that the choice to define uncertainty in this way is arbitrary (but not unreasonable). These odds for uncertainty indicate that for each of the uncertain outcomes we find at best two out of three patients with the disease (odds = 2) or one of three patients without the disease (odds = .5). In other words, we find at best two True Positives against one False Positive, or two True Negatives against one False Negative not sufficient for decisive medical action.  However, this quantification of uncertainty is not cast in concrete: when costs of effective treatment are low and have no serious side effects, we would mind less for False Positives. Similarly, if we have no effective treatment available and there are little consequences for the patient to be diagnosed falsely with a disease, a False Negative would be less important. In all other cases: ignoring the possibility of uncertain test outcomes most often leads to over treatment.
 
 ## Predictive values and standardized predictive values
 
