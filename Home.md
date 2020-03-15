@@ -44,7 +44,7 @@ barplot(t2,beside=T,ylim=c(0,.5),xlab="Ball Color",ylab="Frequency",
         col=c('white', 'black'),axis.lty="solid")
 legend('top', legend=c('Urn 1', 'Urn 2'), fill = c("white", "black"))
 ```
-![Two Urns](https://user-images.githubusercontent.com/37114265/76705325-85fe5800-66df-11ea-8931-600b1969ac1c.jpeg)
+![Two Urns](https://user-images.githubusercontent.com/37114265/76705586-80a20d00-66e1-11ea-9a53-1cddc56d217e.jpeg)
 
 It is easy to see that the probability that the ball is drawn from Urn 1 is largest when it is a Yellow ball and that the probability that the ball is drawn from Urn 2 is largest it is a Blue ball. It is also easy to see that the probabilities for a Red or a Green ball do not differ much for the two Urns. In other words: the validity of a decision for or against Urn 1 or Urn 2 is low. Please note that small differences may be statistically significant in large samples, but here we consider the correctness or validity of the decision, not statistical significance.
 
