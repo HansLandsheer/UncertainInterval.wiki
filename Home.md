@@ -35,12 +35,12 @@ When a Blue ball is presented, we conclude that the ball most probably originate
 
 ```R
 # R code to create barplot
-t1 = read.table(text="  Y	R	G	B
-Urn1	250	170	185	5
-Urn2	10	150	190	80")
+t1 = read.table(text="	Y	R	G	B
+Urn1	0.410	0.279	0.303	0.008
+Urn2	0.023	0.349	0.442	0.186")
 t2 = as.matrix(t1)
 
-barplot(t2,beside=T,ylim=c(0,250),xlab="Ball Color",ylab="Frequency",
+barplot(t2,beside=T,ylim=c(0,.5),xlab="Ball Color",ylab="Frequency",
         col=c('white', 'black'),axis.lty="solid")
 legend('top', legend=c('Urn 1', 'Urn 2'), fill = c("white", "black"))
 ```
