@@ -87,3 +87,5 @@ The standardized predictive values deviate from the common predictive values and
 * The standardized predictive values are equal to the common predictive values and to the Bayesian posttest probabilities when the pretest probability is set to the ratio of the number of balls found in each urn, that is, the prevalence (in this example 430/610). 
 
 The standardized predictive values are closely related to the odds. The standardized predictive values are considered as uncertain when they are between .333 and .667. Predictive values lower than .333 "indicate the other urn". In this case, the decision outcomes are the same as when using the common predictive values, but this is not always the case.
+
+These basic ideas are implemented in the RPV function of the UncertainInterval package.
