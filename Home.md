@@ -5,16 +5,12 @@ The basic medical decision problem is that given an outcome on a test or biomark
 Let us say we have a test for the presence of of metastatic disease to the liver. The test has 4 different values (1 to 4), and the outcome of the test for a patient is 3.
 
 Does the test outcome of 3 indicate the possible presence of metastatic disease to the liver or not? 
+See for a comparable medical dataset tostbegg2 in the UncertainInterval package: Hepatic metastasis ultrasound study - Tosteston & Begg (96 patients).
 
 Let us simplify the problem:
-Let's have two urns, one with 3 yellow balls, 2 red balls and 2 green balls, and a second urn with 2 red balls, 2 green balls and 1 blue ball. There is a total of 12 balls. In a table:
+Let's have two urns. There is one ball presented to you and you have to decide from which urn this ball originates. You have not seen from which urn the ball is drawn and do not know the exact content of each urn. (The drawn ball is the test outcome, urn 1 is the population of healthy patients and urn 2 is the population of patients with the disease. The decision question is: Do we have a patient form the healthy population (urn 1) or from the population of patients with the disease (urn 2)).
 
-|        | Y  | R  | G  | B  | Total |
-| ------ | -- | -- | -- | -- | ----- |
-| Urn 1  | 3  | 2  | 2  | 0  | 7     |
-| Urn 2  | 0  | 2  | 2  | 1  | 5     |
-
-There is one ball presented to you and you have to decide from which urn this ball originates. You have not seen from which urn the ball is drawn and do not know the exact content of each urn, but you know from a previous study of a much larger sample the distributions of the balls found in these urns:
+But luckily you know from a previous norm study of a much larger sample the distributions of the balls commonly found in these urns:
 
 |        | Y  | R  | G  | B  | Total |
 | ------ | -- | -- | -- | -- | ----- |
@@ -48,7 +44,7 @@ Commonly, predictive values are defined for the positive and negative classifica
 Positive Predictive Value: PPV = (true positives) / (true positives + false positives)  
 Negative Predictive Value: NPV = (true negatives) / (true negatives + false negatives)  
 
-but it is easy to calculate predictive values for each outcome of the test:
+but it is also easy to calculate predictive values for each outcome:
 
 If we consider Urn 1 as the urn containing all "true positive outcomes":  
 PV<sub>Yellow|Urn1</sub> = 250 / (250 + 10) = 0.9615     
@@ -64,9 +60,9 @@ PV<sub>Blue|Urn1</sub> = 80 / (5 + 80) = 0.9412
 
 It is easy to see that if calculate a predictive value for the same color value, the predictive value when urn 1 is true is 1 - the predictive value when urn 2 is true: PV_{Yellow|Urn1} = 1 - PV_{Yellow|Urn2}. This is also true for the common positive and negative predictive values, when they would be calculated for the same classification. 
 
-However, there is a well known problem with predictive values calculated in this way. They are dependent on the number of observations (balls) in each sample (urn). This is called the **prevalence** problem.
+However, there is a well known problem with predictive values calculated in this way: They are dependent on the number of observations (balls) in each sample (urn). 
 
-It is better to consider the two urns as independent samples and to use the relative frequencies of each urn. These predictive values are known as **standardized predictive values**:
+It is better to consider the two urns as **independent samples** and to use the relative frequencies of each urn. These predictive values are known as **standardized predictive values**:
 
 If we consider Urn 1 as the urn containing all "true positive outcomes":  
 SPV<sub>Yellow|Urn1</sub> = 0.410 / (0.410 + 0.023) =  0.9463      
@@ -82,6 +78,15 @@ SPV<sub>Blue|Urn2</sub> = 0.186 / (0.008 + 0.186) = 0.9578
 
 These Standardized Predictive Values too add up to 1: SPV<sub>Yellow|Urn1</sub> = 1 - SPV<sub>Yellow|Urn2</sub>  
 
-Clearly, these standardized predictive values deviate from the common predictive values and more so when the samples (urns) deviate more in size from each other. The standardized predictive values are equal to the common predictive values when each urn contains the same amount of balls (that is, when prevalence  is .5).
+Please note:
+* We do not know from which urn the ball is drawn and we assume a random draw and therefore that each urn has a 50% chance to be chosen.
+* I reality we often have good reasons to suspect that the patient does have the disease, but to stay at the safe side we choose a 50% chance. It is often difficult to find a good quantification of "good reasons".
+* Please note that the "50% to be chosen" is not based on the number of balls commonly found in each urn (that is: it is independent of population prevalence).
+* Bayesian calculations provide the same outcomes for the posttest probabilities as for the standardized predictive values, provided that the pretest probability is set to .5.
+* The diagnostic decision problem differs from the epidemiological question: When given the test score of the patient, what is the probability that a randomly selected individual from a single large population is a true patient? In that case prevalence is relevant (see [the Bayesian example to find a true drug user](https://en.wikipedia.org/wiki/Bayes%27_theorem).)
 
-The standardized predictive values are closely related to the odds. The standardized predictive values are considered as uncertain when they are between .333 and .667. Predictive values lower than .333 "indicate the other urn". In this case, the decision outcomes are the same as when using the common predictive values, but this is not alway the case.
+The standardized predictive values deviate from the common predictive values and more so when the samples (urns) deviate more in size from each other. The standardized predictive values are equal to the common predictive values when each urn contains the same amount of balls (that is, when prevalence  is .5).
+
+* The standardized predictive values are equal to the common predictive values and to the Bayesian posttest probabilities when the pretest probability is set to the ratio of the number of balls found in each urn, that is, the prevalence (in this example 430/610). 
+
+The standardized predictive values are closely related to the odds. The standardized predictive values are considered as uncertain when they are between .333 and .667. Predictive values lower than .333 "indicate the other urn". In this case, the decision outcomes are the same as when using the common predictive values, but this is not always the case.
