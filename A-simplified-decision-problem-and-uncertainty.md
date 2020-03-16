@@ -1,5 +1,3 @@
-# A simplified decision problem and uncertainty
-
 The basic medical decision question is: Given an outcome on a test or biomarker, does that outcome indicate the presence of the targeted illness or not?
 
 For example: we have a test for the presence of of metastatic disease to the liver. The test has 4 different values (1 to 4), and the outcome of the test for a patient is 3. Does the test outcome of 3 indicate the possible presence of metastatic disease to the liver or not? See for a comparable medical dataset tostbegg2 in the UncertainInterval package: Hepatic metastasis ultrasound study - Tosteston & Begg (96 patients).
