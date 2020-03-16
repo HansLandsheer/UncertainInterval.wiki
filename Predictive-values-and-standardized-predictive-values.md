@@ -1,0 +1,58 @@
+# Predictive values and standardized predictive values
+
+Let us again visit the simplified decision problem with two urns:
+
+
+
+Commonly, predictive values are defined for the positive and negative classification:  
+Positive Predictive Value: PPV = (true positives) / (true positives + false positives)  
+Negative Predictive Value: NPV = (true negatives) / (true negatives + false negatives)  
+
+but it is also easy to calculate predictive values for each outcome:
+
+If we consider Urn 1 as the urn containing all "true positive outcomes":  
+PV<sub>Yellow|Urn1</sub> = 250 / (250 + 10) = 0.9615     
+PV<sub>Red|Urn1</sub> = 170 / (170 + 150) = 0.5312  
+PV<sub>Green|Urn1</sub> = 185 / (185 + 190) = 0.4933  
+PV<sub>Blue|Urn1</sub> = 5 / (5 + 80) = 0.0588  
+
+If we consider Urn 2 as the urn containing all "true negative outcomes":  
+PV<sub>Yellow|Urn2</sub> = 10 / (250 + 10) = 0.0385   
+PV<sub>Red|Urn2</sub> = 150 / (170 + 150) = 0.4688  
+PV<sub>Green|Urn2</sub> = 190 / (185 + 190) = 0.5067  
+PV<sub>Blue|Urn1</sub> = 80 / (5 + 80) = 0.9412  
+
+It is easy to see that if calculate a predictive value for the same color value, the predictive value when urn 1 is true is 1 - the predictive value when urn 2 is true: PV<sub>Yellow|Urn1</sub> = 1 - PV<sub>Yellow|Urn2</sub>. This is also true for the common positive and negative predictive values, when they would be calculated for the same classification. 
+
+However, there is a well known problem with predictive values calculated in this way: They are dependent on the number of observations (balls) in each sample (urn). 
+
+It is better to consider the two urns as **independent samples** and to use the relative frequencies of each urn. These predictive values are known as **standardized predictive values**:
+
+If we consider Urn 1 as the urn containing all "true positive outcomes":  
+SPV<sub>Yellow|Urn1</sub> = 0.410 / (0.410 + 0.023) =  0.9463      
+SPV<sub>Red|Urn1</sub> = 0.279 / (0.279 + 0.349) = 0.4441    
+SPV<sub>Green|Urn1</sub> = 0.303 / (0.303 + 0.442) = 0.4070   
+SPV<sub>Blue|Urn1</sub> = 0.008 / (0.008 + 0.186) = 0.0422    
+
+If we consider Urn 2 as the urn containing all "true negative outcomes":  
+SPV<sub>Yellow|Urn2</sub> = 0.023 / (0.410 + 0.023) =  0.0537    
+SPV<sub>Red|Urn2</sub> = 0.349 / (0.279 + 0.349) = 0.5559     
+SPV<sub>Green|Urn2</sub> = 0.442 / (0.303 + 0.442) = 0.5930     
+SPV<sub>Blue|Urn2</sub> = 0.186 / (0.008 + 0.186) = 0.9578   
+
+These Standardized Predictive Values too add up to 1: SPV<sub>Yellow|Urn1</sub> = 1 - SPV<sub>Yellow|Urn2</sub>  
+
+Please note:
+* We do not know from which urn the ball is drawn and we assume a random draw and therefore that each urn has a 50% chance to be chosen.
+* I reality we often have good reasons to suspect that the patient does have the disease, but to stay at the safe side we choose a 50% chance. It is often difficult to find a good quantification of "good reasons".
+* Please note that the "50% to be chosen" is not based on the number of balls commonly found in each urn (that is: it is independent of population prevalence).
+* Bayesian calculations provide the same outcomes for the posttest probabilities as for the standardized predictive values, provided that the pretest probability is set to .5.
+* The diagnostic decision problem differs from the epidemiological question: When given the test score of the patient, what is the probability that a randomly selected individual from a single large population is a true patient? In that case prevalence is relevant (see [the Bayesian example to find a true drug user](https://en.wikipedia.org/wiki/Bayes%27_theorem).)
+
+The standardized predictive values deviate from the common predictive values and more so when the samples (urns) deviate more in size from each other. The standardized predictive values are equal to the common predictive values when each urn contains the same amount of balls (that is, when prevalence  is .5).
+
+* The standardized predictive values are equal to the common predictive values and to the Bayesian posttest probabilities when the pretest probability is set to the ratio of the number of balls found in each urn, that is, the prevalence (in this example 430/610). 
+
+The standardized predictive values are closely related to the odds. The standardized predictive values are considered as uncertain when they are between .333 and .667. Predictive values lower than .333 "indicate the other urn". In this case, the decision outcomes are the same as when using the common predictive values, but this is not always the case.
+
+These basic ideas are implemented in the RPV function of the UncertainInterval package.
