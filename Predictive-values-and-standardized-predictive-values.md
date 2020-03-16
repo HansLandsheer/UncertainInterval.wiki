@@ -2,11 +2,24 @@
 
 Let us again visit the simplified decision problem with two urns:
 
+We have a norm study of a large sample the distributions of the balls commonly found in these urns:
 
+Y	R	G	B	Total
+Urn 1	250	170	185	5	610
+Urn 2	10	150	190	80	430
+Or as a proportional table:
+
+Y	R	G	B	Total
+Urn 1	0.410	0.279	0.303	0.008	1
+Urn 2	0.023	0.349	0.442	0.186	1
+We use these data to decide whether the presented ball comes from urn 1 or urn 2. 
+
+What are the predictive values?
 
 Commonly, predictive values are defined for the positive and negative classification:  
 Positive Predictive Value: PPV = (true positives) / (true positives + false positives)  
-Negative Predictive Value: NPV = (true negatives) / (true negatives + false negatives)  
+Negative Predictive Value: NPV = (true negatives) / (true negatives + false negatives) 
+This requires a single cut-point for a positive or negative decision. 
 
 but it is also easy to calculate predictive values for each outcome:
 
