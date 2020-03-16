@@ -9,12 +9,6 @@ We have a norm study of a large sample the distributions of the balls commonly f
 | Urn 1  | 250  | 170  | 185  | 5  | 610 |
 | Urn 2  | 10  | 150  | 190 | 80  | 430  |
 
-Or as a proportional table:
-|        | Y  | R  | G  | B  | Total |
-| ------ | -- | -- | -- | -- | ----- |
-| Urn 1  | 0.410 | 0.279 | 0.303 | 0.008  | 1    |
-| Urn 2  | 0.023 | 0.349 | 0.442 | 0.186| 1    |
-
 When a single ball is drawn from one of the two urns (populations), we can use these data to decide whether the presented ball comes from urn 1 or urn 2. 
 
 Please note that for this decision problem it is always assumed (whatever the decision model used) that the ball that is drawn (the outcome on a test or biomarker) comes from one of the two Urns (populations) and that the norm sample that is used to calculate the necessary estimates is representative for these two urns (populations).
@@ -42,13 +36,23 @@ PV<sub>Yellow|Urn2</sub> = 10 / (250 + 10) = 0.0385
 PV<sub>Red|Urn2</sub> = 150 / (170 + 150) = 0.4688  
 PV<sub>Green|Urn2</sub> = 190 / (185 + 190) = 0.5067  
 PV<sub>Blue|Urn1</sub> = 80 / (5 + 80) = 0.9412  
-Clearly, when we decide only to use a Yellow ball for a negative decision and a Blue ball for a positive decision, we have a high probability to be correct. In the case of a Red or Green ball we do not jump to a conclusion as we have a high probability to be incorrect. 
+
+Clearly, when we decide only to use a Yellow ball for a negative decision and a Blue ball for a positive decision, we have a high probability to be correct. In the case of a Red or Green ball we do not jump to a conclusion as we have a high probability to be incorrect. In stead we wait for more data, the result of a second test or we wait how the patients illness progresses (our Urn example fails us here).
 
 It is easy to see that if calculate a predictive value for the same color value, the predictive value when urn 1 is true is 1 - the predictive value when urn 2 is true: PV<sub>Yellow|Urn1</sub> = 1 - PV<sub>Yellow|Urn2</sub>. This is also true for the common positive and negative predictive values, when they would be calculated for the same classification. 
 
 However, there is a well known problem with predictive values calculated in this way: They are dependent on the number of observations (balls) in each sample (urn). 
 
-It is better to consider the two urns as **independent samples** and to use the relative frequencies of each urn. These predictive values are known as **standardized predictive values**:
+It is better to consider the two urns as **independent samples** and to use the relative frequencies of each urn. 
+
+The table of relative frequencies:  
+
+|        | Y  | R  | G  | B  | Total |
+| ------ | -- | -- | -- | -- | ----- |
+| Urn 1  | 0.410 | 0.279 | 0.303 | 0.008  | 1    |
+| Urn 2  | 0.023 | 0.349 | 0.442 | 0.186| 1    |
+
+These predictive values are known as **standardized predictive values**:
 
 If we consider Urn 1 as the urn containing all "true positive outcomes":  
 SPV<sub>Yellow|Urn1</sub> = 0.410 / (0.410 + 0.023) =  0.9463      
