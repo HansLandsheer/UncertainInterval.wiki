@@ -1,6 +1,6 @@
 Let us again visit the [simplified decision problem](https://github.com/HansLandsheer/UncertainInterval/wiki/A-simplified-decision-problem-and-uncertainty) with two urns:
 
-We have a norm study of large samples of the distributions of the balls commonly found in these urns:
+We have a norm study with large samples of the distributions of the balls commonly found in these urns:
 
 |        | Y  | R  | G  | B  | Total |
 | ------ | -- | -- | -- | -- | ----- |
