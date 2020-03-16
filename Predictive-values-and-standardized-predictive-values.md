@@ -4,24 +4,32 @@ Let us again visit the simplified decision problem with two urns:
 
 We have a norm study of a large sample the distributions of the balls commonly found in these urns:
 
-Y	R	G	B	Total
-Urn 1	250	170	185	5	610
-Urn 2	10	150	190	80	430
-Or as a proportional table:
+|        | Y  | R  | G  | B  | Total |
+| ------ | -- | -- | -- | -- | ----- |
+| Urn 1  | 250  | 170  | 185  | 5  | 610 |
+| Urn 2  | 10  | 150  | 190 | 80  | 430  |
 
-Y	R	G	B	Total
-Urn 1	0.410	0.279	0.303	0.008	1
-Urn 2	0.023	0.349	0.442	0.186	1
-We use these data to decide whether the presented ball comes from urn 1 or urn 2. 
+Or as a proportional table:
+|        | Y  | R  | G  | B  | Total |
+| ------ | -- | -- | -- | -- | ----- |
+| Urn 1  | 0.410 | 0.279 | 0.303 | 0.008  | 1    |
+| Urn 2  | 0.023 | 0.349 | 0.442 | 0.186| 1    |
+
+When a single ball is drawn from one of the two urns (populations), we can use these data to decide whether the presented ball comes from urn 1 or urn 2. 
+
+Please note that for this decision problem it is always assumed (whatever the decision model used) that the ball that is drawn (the outcome on a test or biomarker) comes from one of the two Urns (populations) and that the norm sample that is used to calculate the necessary estimates is representative for these two urns (populations).
 
 What are the predictive values?
 
 Commonly, predictive values are defined for the positive and negative classification:  
 Positive Predictive Value: PPV = (true positives) / (true positives + false positives)  
 Negative Predictive Value: NPV = (true negatives) / (true negatives + false negatives) 
-This requires a single cut-point for a positive or negative decision. 
+This requires a single cut-point for a positive or negative decision. We could Yellow and Red balls for a negative decision (for Urn 1) and and a draw of a Green or Blue ball for a positive decision (Urn 2). In that case:  
+PPV = (190 + 80) / (185 + 5 + 190 + 80) = 0.59
+NPV = (250 + 170) / (250 + 170 + 10 + 150) = 0.72
+PPV is unsatisfactory low and NPV is barely sufficient.
 
-but it is also easy to calculate predictive values for each outcome:
+It is also easy to calculate predictive values for a range of scores and even for a single discrete score:
 
 If we consider Urn 1 as the urn containing all "true positive outcomes":  
 PV<sub>Yellow|Urn1</sub> = 250 / (250 + 10) = 0.9615     
@@ -34,6 +42,7 @@ PV<sub>Yellow|Urn2</sub> = 10 / (250 + 10) = 0.0385
 PV<sub>Red|Urn2</sub> = 150 / (170 + 150) = 0.4688  
 PV<sub>Green|Urn2</sub> = 190 / (185 + 190) = 0.5067  
 PV<sub>Blue|Urn1</sub> = 80 / (5 + 80) = 0.9412  
+Clearly, when we decide only to use a Yellow ball for a negative decision and a Blue ball for a positive decision, we have a high probability to be correct. In the case of a Red or Green ball we do not jump to a conclusion as we have a high probability to be incorrect. 
 
 It is easy to see that if calculate a predictive value for the same color value, the predictive value when urn 1 is true is 1 - the predictive value when urn 2 is true: PV<sub>Yellow|Urn1</sub> = 1 - PV<sub>Yellow|Urn2</sub>. This is also true for the common positive and negative predictive values, when they would be calculated for the same classification. 
 
