@@ -1,15 +1,15 @@
 Let us again visit the simplified decision problem with two urns:
 
-We have a norm study of a large sample the distributions of the balls commonly found in these urns:
+We have a norm study of large samples of the distributions of the balls commonly found in these urns:
 
 |        | Y  | R  | G  | B  | Total |
 | ------ | -- | -- | -- | -- | ----- |
 | Urn 1  | 250  | 170  | 185  | 5  | 610 |
 | Urn 2  | 10  | 150  | 190 | 80  | 430  |
 
-When a single ball is drawn from one of the two urns (populations), we can use these data to decide whether the presented ball comes from urn 1 or urn 2. 
+When a single ball is drawn (outcome of a test or biomarker) from one of the two urns (populations), we can use these norm data to decide whether the presented ball comes from urn 1 or urn 2. 
 
-Please note that for this decision problem it is always assumed (whatever the decision model used) that the ball that is drawn (the outcome on a test or biomarker) comes from one of the two Urns (populations) and that the norm sample that is used to calculate the necessary estimates is representative for these two urns (populations).
+Please note that for this decision problem it is always assumed (whatever the decision model used) that the ball that is drawn (the outcome on a test or biomarker) comes from one of the two Urns (populations with and without the targeted disease) and that the norm sample that is used to calculate the necessary estimates is representative for these two urns (populations).
 
 What are the predictive values?
 
@@ -21,7 +21,7 @@ PPV = (190 + 80) / (185 + 5 + 190 + 80) = 0.59
 NPV = (250 + 170) / (250 + 170 + 10 + 150) = 0.72  
 PPV is unsatisfactory low and NPV is barely sufficient.
 
-It is also easy to calculate predictive values for a range of scores and even for a single discrete score:
+It is also easy to calculate predictive values for other ranges of scores and even for a single discrete score:
 
 If we consider Urn 1 as the urn containing all "true positive outcomes":  
 PV<sub>Yellow|Urn1</sub> = 250 / (250 + 10) = 0.9615     
@@ -37,7 +37,7 @@ PV<sub>Blue|Urn1</sub> = 80 / (5 + 80) = 0.9412
 
 Clearly, when we decide only to use a Yellow ball for a negative decision and a Blue ball for a positive decision, we have a high probability to be correct. In the case of a Red or Green ball we do not jump to a conclusion as we have a high probability to be incorrect. In stead we wait for more data, the result of a second test or we wait how the patients illness progresses (our Urn example fails us here).
 
-It is easy to see that if calculate a predictive value for the same color value, the predictive value when urn 1 is true is 1 - the predictive value when urn 2 is true: PV<sub>Yellow|Urn1</sub> = 1 - PV<sub>Yellow|Urn2</sub>. This is also true for the common positive and negative predictive values, when they would be calculated for the same classification. 
+It is easy to see that if calculate a predictive value for the same color value, the predictive value when urn 1 is true is 1 - the predictive value when urn 2 is true: PV<sub>Yellow|Urn1</sub> = 1 - PV<sub>Yellow|Urn2</sub>. This is also true for the common positive and negative predictive values, when they would be both calculated for the same range of scores. 
 
 However, there is a well known problem with predictive values calculated in this way: They are dependent on the number of observations (balls) in each sample (urn). 
 
