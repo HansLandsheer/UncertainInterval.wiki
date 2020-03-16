@@ -1,5 +1,3 @@
-# Predictive values and standardized predictive values
-
 Let us again visit the simplified decision problem with two urns:
 
 We have a norm study of a large sample the distributions of the balls commonly found in these urns:
@@ -18,9 +16,9 @@ What are the predictive values?
 Commonly, predictive values are defined for the positive and negative classification:  
 Positive Predictive Value: PPV = (true positives) / (true positives + false positives)  
 Negative Predictive Value: NPV = (true negatives) / (true negatives + false negatives) 
-This requires a single cut-point for a positive or negative decision. We could Yellow and Red balls for a negative decision (for Urn 1) and and a draw of a Green or Blue ball for a positive decision (Urn 2). In that case:  
-PPV = (190 + 80) / (185 + 5 + 190 + 80) = 0.59
-NPV = (250 + 170) / (250 + 170 + 10 + 150) = 0.72
+This requires a single cut-point for a positive or negative decision. We could Yellow and Red balls for a negative decision (for Urn 1) and and a draw of a Green or Blue ball for a positive decision (Urn 2). In that case:   
+PPV = (190 + 80) / (185 + 5 + 190 + 80) = 0.59  
+NPV = (250 + 170) / (250 + 170 + 10 + 150) = 0.72  
 PPV is unsatisfactory low and NPV is barely sufficient.
 
 It is also easy to calculate predictive values for a range of scores and even for a single discrete score:
@@ -70,8 +68,8 @@ These Standardized Predictive Values too add up to 1: SPV<sub>Yellow|Urn1</sub> 
 
 Please note:
 * We do not know from which urn the ball is drawn and we assume a random draw and therefore that each urn has a 50% chance to be chosen.
-* I reality we often have good reasons to suspect that the patient does have the disease, but to stay at the safe side we choose a 50% chance. It is often difficult to find a good quantification of "good reasons".
-* Please note that the "50% to be chosen" is not based on the number of balls commonly found in each urn (that is: it is independent of population prevalence).
+* In reality we often have good reasons to suspect that the patient does have the disease, but to stay at the safe side we choose a 50% chance. It is often difficult to find a good quantification for "good reasons".
+* Please note that the "50% to be chosen for the two Urns" is not based on the number of balls commonly found in each urn (that is: it is independent of population prevalence).
 * Bayesian calculations provide the same outcomes for the posttest probabilities as for the standardized predictive values, provided that the pretest probability is set to .5.
 * The diagnostic decision problem differs from the epidemiological question: When given the test score of the patient, what is the probability that a randomly selected individual from a single large population is a true patient? In that case prevalence is relevant (see [the Bayesian example to find a true drug user](https://en.wikipedia.org/wiki/Bayes%27_theorem).)
 
