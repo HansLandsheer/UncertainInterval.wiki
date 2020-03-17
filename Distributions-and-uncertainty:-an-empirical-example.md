@@ -26,7 +26,7 @@ Typically, these uncertain test scores are found around the point of intersectio
 
 The UncertainInterval package offers various functions to estimate the range of test scores that are considered to offer insufficient certainty to make a decision for or against the presence of the impairment or disease or for decisive medical action. The RPV function offers a straightforward criterion for the uncertainty: odds of the presence of the impairment between 2 and .5. In other words: when at best there is for every two correct decisions one false decision, this is called too uncertain. This criterion is not universal. There are situations where we accept considerable decision uncertainty. This is most clearly when a disease is deadly when it remains untreated, while the effective treatment is relatively harmless for a falsely diagnosed patient. However, in many situations we have to deal with illnesses which are less serious, with illnesses that have no known effective treatment, or with treatments that have serious side effects that are most unwanted when a patient does not have the disease.
 
-When finding a test result that is considered as too uncertain, various line of actions can be taken:
+When a test result is found that is considered as too uncertain, various line of actions can be taken:
 * Re-testing, when there is the suspicion that the test result is not representative for the patient as the result of disturbing factors.
 * Applying an additional, preferably better test.
 * Awaiting further developments, after instructing the patient which signs indicate a worsening of the impairment or disease.
