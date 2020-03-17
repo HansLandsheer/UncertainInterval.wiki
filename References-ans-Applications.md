@@ -1,0 +1,15 @@
+# References  
+* Landsheer, J. A. (2016). Interval of uncertainty: an alternative approach for the determination of decision thresholds, with an illustrative application for the prediction of prostate cancer. PloS one, 11(11). https://doi.org/10.1371/journal.pone.0166007   
+* Landsheer, J. A. (2018). The clinical relevance of methods for handling inconclusive medical test results: quantification of uncertainty in medical decision-making and screening. Diagnostics, 8(2), 32. https://doi.org/10.3390/diagnostics8020032  
+* Landsheer, J. A. (2020). Impact of the Prevalence of Cognitive Impairment on the Accuracy of the Montreal Cognitive Assessment: The Advantage of Using two MoCA Thresholds to Identify Error-prone Test Scores. Alzheimer Disease & Associated Disorders. https://doi.org/10.1097/WAD.0000000000000365   
+
+# Applications  
+* Pocar, P., Scarpa, P., Berrini, A., Cagnardi, P., Rizzi, R., & Borromeo, V. (2019). Diagnostic potential of simplified methods for measuring glomerular filtration rate to detect chronic kidney disease in dogs. Journal of veterinary internal medicine, 33(5), 2105-2116. https://doi.org/10.1111/jvim.15573  
+* Stojadinovic, M., Vukovic, I., Ivanovic, M., Stojadinovic, M., Milovanovic, D., Pantic, D., & Jankovic, S. (2019). Optimal threshold of the prostate health index in predicting aggressive prostate cancer using predefined cost–benefit ratios and prevalence. International Urology and Nephrology, 1-9. https://doi.org/10.1007/s11255-019-02367-z  
+* Skiadopoulos, A., Moore, E. E., Sayles, H. R., Schmid, K. K., & Stergiou, N. (2020). Step width variability as a discriminator of age-related gait changes. Journal of NeuroEngineering and Rehabilitation, 17(1), 1-13. https://doi.org/10.1186/s12984-020-00671-9  
+
+#  UncertainInterval packages (with vignettes) on CRAN
+https://cran.r-project.org/web/packages/UncertainInterval/index.html  
+
+
+ 
