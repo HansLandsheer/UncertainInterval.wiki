@@ -12,16 +12,24 @@ data(synthdata_NACC)
 df = na.omit(data.frame(ref.1=synthdata_NACC$ref.1, MOCATOTS.1=synthdata_NACC$MOCATOTS.1))
 x = barplotMD(df$ref.1, df$MOCATOTS.1, plot='densities')
 get.intersection(df$ref.1, df$MOCATOTS.1)
-segments(x0=(x[2,23+1]+x[1,24+1])/2, y0=0, y1=.12, col='red')
+segments(x0=(x[2,23+1]+x[1,24+1])/2, y0=0, y1=.12, col='red') # draw a red line at the point of intersection
 # offset by 1, because the first score is 0
 ```
-![Moca dens](https://user-images.githubusercontent.com/37114265/76850353-7f8af000-6847-11ea-835f-125722749a2e.jpeg)  
+![Moca dens](https://user-images.githubusercontent.com/37114265/76855164-da751500-6850-11ea-83ba-29de58ef7d05.jpeg)    
 **Figure 1: Mixed densities of the Montreal Cognitive Assessment scores of patients with (1) and without cognitive impairment (0).**
 
 > Note: Regretfully there is a bug in the BarplotMD function of version 0.5.2 and earlier: the legend is coded reversely. This will be repaired in the next version. Figure 1 has the correct coding.
 
-It is easy to see that not all MoCA test scores have the same validity. The lower scores uniquely identify patients with cognitive impairment, while the higher scores provide large probabilities to identify a patient without cognitive impairment while they have a low probability to identify a patient with cognitive impairment. There is a middle range of test scores that are problematic: they show both high probabilities to identify  patients with and patients without cognitive impairment. These test scores are called uncertain.
+It is easy to see that not all MoCA test scores have the same validity. The lower scores uniquely identify patients with cognitive impairment, while the higher scores provide large probabilities to identify a patient without cognitive impairment while they have a low probability to identify a patient with cognitive impairment. The upper and lower test scores offer therefore a high validity. There is an in-between interval of test scores that are problematic: they show both high probabilities to identify  patients with and patients without cognitive impairment. These test scores are called uncertain.
 
-Typically, these uncertain test scores are found around the point of intersection, the point where the two densities are equal to each other.
+Typically, these uncertain test scores are found around the point of intersection, the point where the two densities are equal to each other. In other words: most classification errors are made when test outcomes are close to the point of intersection. The estimate of the point of intersection is 23.5. The estimate of the point of intersection is equal (or almost equal) to the Youden threshold, the point where the sum of Sensitivity and Specificity is maximized and the sum of classification errors is minimized. 
+
+The UncertainInterval package offers various functions to estimate the range of test scores that are considered to offer insufficient certainty to make a decision for or against the presence of the impairment or disease or for decisive medical action. The RPV function offers a straightforward criterion for the uncertainty: odds of the presence of the impairment between 2 and .5. In other words: when at best there is for every two correct decisions one false decision, this is called too uncertain. This criterion is not universal. There are situations where we accept considerable decision uncertainty. This is most clearly when a disease is deadly when it remains untreated, while the effective treatment is relatively harmless for a falsely diagnosed patient. However, in many situations we have to deal with illnesses which are less serious, with illnesses that have no known effective treatment, or with treatments that have serious side effects that are most unwanted when a patient does not have the disease.
+
+When finding a test result that is considered as too uncertain, various line of actions can be taken:
+* Re-testing, when there is the suspicion that the test result is not representative for the patient as the result of disturbing factors.
+* Applying an additional, preferably better test.
+* Awaiting further developments, after instructing the patient which signs indicate a worsening of the impairment or disease.
+* Active periodical monitoring whether the disease has possibly grown worse.
 
 
