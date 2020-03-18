@@ -8,7 +8,7 @@
 * Stojadinovic, M., Vukovic, I., Ivanovic, M., Stojadinovic, M., Milovanovic, D., Pantic, D., & Jankovic, S. (2019). Optimal threshold of the prostate health index in predicting aggressive prostate cancer using predefined cost–benefit ratios and prevalence. International Urology and Nephrology, 1-9. https://doi.org/10.1007/s11255-019-02367-z  
 * Skiadopoulos, A., Moore, E. E., Sayles, H. R., Schmid, K. K., & Stergiou, N. (2020). Step width variability as a discriminator of age-related gait changes. Journal of NeuroEngineering and Rehabilitation, 17(1), 1-13. https://doi.org/10.1186/s12984-020-00671-9  
 
-#  UncertainInterval packages (with vignettes) on CRAN
+#  UncertainInterval packages (with hands-on vignettes) on CRAN
 https://cran.r-project.org/web/packages/UncertainInterval/index.html  
 
 
