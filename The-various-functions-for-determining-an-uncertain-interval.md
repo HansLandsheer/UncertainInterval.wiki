@@ -15,3 +15,25 @@ A frequently used criterion for the determination of the single cut-point is the
 patients with the disease present is at this point equal to the probability that the patient belongs to the population without the disease. In that case we call the test score uncertain or inconclusive.
 * An interval around the point of intersection offers too much uncertainty about the true condition of the patient.
 * It is often better to NOT use these uncertain test scores as a basis for decisive medical action. In stead, a more cautious line of action can be followed, such as [active surveillance or watchful waiting](https://www.cancer.org/cancer/prostate-cancer/treating/watchful-waiting.html).
+
+# Functions for the determination of an Uncertain Interval
+The following three functions all define the uncertain interval as an interval of test scores with a given low value for the Sensitivity and Specificity. For the test scores within this interval, the point of intersection is used as a cut-point for the determination of Sensitivity and Specificity.
+* **ui.nonpar**: for the non-parametric determination of an uncertain interval around the point of intersection that can be applied to continuous test scores with unspecified distributions. This function searches iteratively for an interval of test scores around the point of intersection where the test scores within this interval have a low value for both Sensitivity and Specificity (the default value is .55). Simulation results and an application to a clinical example are published in Landsheer (2016). The clinical example concerns the prediction of the severity of prostate cancer and is applied to data published by Hosmer and Lemeshow (2000). 
+* **ui.binormal**. This function is used for the determination of an uncertain interval when the two distributions of test scores are assumed to follow a bi-normal distribution. The function uses an optimization algorithm. In Landsheer (2018) simulation results are published. The capabilities of the trichotomization method are demonstrated on an empirical data set of 75 female Duchenne muscular dystrophy (DMD) carriers and 134 female DMD non-carriers using the serum creatine kinase (CK) marker for the determination of DMD carriers. 
+* **nl.opt.general**. This function is used for the determination of an uncertain interval when the two distributions of test scores are assumed to follow a known distribution. A wide variety of different distributions are covered.
+For comparison, the TG-ROC method of Greiner (1995; 1996) and the Grey-zone method of
+Coste et al. (2006; 2003) have been used in the two publications (Landsheer 2016, 2018). 
+
+* **ui.ordinal**. As tests can have a limited number discrete scores of interval level, while the available normative groups are small, a function has been added for the exploration of possible uncertain intervals of such ordinal test results (ui.ordinal). This function can be applied to small samples of tests with a limited number of ordinal outcomes but as such it is **intended for exploration**. Preferably, the determination of cutoff scores intended for general
+use should be based on large samples. When the number of discrete scores is small, Se and Sp of a middle section can vary greatly and a specific value such as the default value of Se and Sp of .55 may be hard to obtain. The ui.ordinal function therefore allows for multiple criteria that can be used for the determination of an inconclusive middle section.
+
+
+As
+the software for these methods is not generally available, two functions (TG.ROC and greyzone)
+have been added to the UncertainInterval package from version 0.5 onwards. These two methods
+are also trichotomization methods but differ from the UncertainInterval methods. Both
+methods are based on dichotomous operation characteristics for all possible cutoff-scores of
+the test. The resulting middle section of the trichotomization (called intermediate or greyzone)
+often overlaps the interval of uncertain test scores but is not necessarily related to the
+optimal dichotomous cutoff score or to equality of densities and can have different properties.
+These differences are discussed in Landsheer (2018).
