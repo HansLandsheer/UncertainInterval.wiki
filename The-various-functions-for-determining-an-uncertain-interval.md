@@ -11,8 +11,7 @@ A frequently used criterion for the determination of the single cut-point is the
 
 # Basic ideas behind the Uncertain Interval methods
 * Not all test scores offer equal validity for distinguishing the two groups of patients. In this example, the highest and lowest offer the best distinction, but scores somewhere in the middle offer hardly a distinction. This is true for almost every medical test.
-* The test scores around the point of intersection offer the lowest distinction. The [probability or likelihood](http://www.statisticalengineering.com/Weibull/likelihood.html) that the patient belongs to the population of 
-patients with the disease present is at this point equal to the probability that the patient belongs to the population without the disease. In that case we call the test score uncertain or inconclusive.
+* The test scores around the point of intersection of the two density distributions offer the lowest distinction. The [probability or likelihood](http://www.statisticalengineering.com/Weibull/likelihood.html) that the patient belongs to the population of patients with the disease present is at this point equal to the probability that the patient belongs to the population without the disease. In that case we call the test score uncertain or inconclusive.
 * An interval around the point of intersection offers too much uncertainty about the true condition of the patient.
 * It is often better to NOT use these uncertain test scores as a basis for decisive medical action. In stead, a more cautious line of action can be followed, such as [active surveillance or watchful waiting](https://www.cancer.org/cancer/prostate-cancer/treating/watchful-waiting.html).
 
