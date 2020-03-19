@@ -1,6 +1,6 @@
 From 2016 onward I have worked on this project. In this time period some insights have changed, although the basic ideas have remained the same. On this page I explain the differences between the various methods.
 
-# Usual procedures
+# Usual single cut-point procedures
 Most medical tests or bio-markers are created and validated for distinguishing patients with a targeted disease or condition from patients who do not have that disease or condition.  
 
 Commonly, two normative groups are used: a group of patients who have the disease and a group of patients who does not. The distinction between the two groups is made with a reference measurement, often called the '[gold standard](https://en.wikipedia.org/wiki/Gold_standard_(test))'. For these two groups, a single cut-point is determined: when higher scores indicate the presence of the disease, patients with a higher score receive a positive classification (for the probable presence of the disease) and patients with a lower score receive a negative classification (for the probable absence of the disease). Of course, this is reversed when lower test results  indicate the presence of the disease.   
@@ -27,13 +27,9 @@ Coste et al. (2006; 2003) have been used in the two publications (Landsheer 2016
 * **ui.ordinal**. As tests can have a limited number discrete scores of interval level, while the available normative groups are small, a function has been added for the exploration of possible uncertain intervals of such ordinal test results (ui.ordinal). This function can be applied to small samples of tests with a limited number of ordinal outcomes but as such it is **intended for exploration**. Preferably, the determination of cutoff scores intended for general
 use should be based on large samples. When the number of discrete scores is small, Se and Sp of a middle section can vary greatly and a specific value such as the default value of Se and Sp of .55 may be hard to obtain. The ui.ordinal function therefore allows for multiple criteria that can be used for the determination of an inconclusive middle section.
 
+* **RPV (Reliable Predictive Values)**. This function is can be applied to intervals of test scores with attributed ordinal values or even to individual ordinal test scores. The method is distribution free.
+This function has a straightforward criterion for uncertainty, as predictive values can be calculated for any interval of test scores. The criterion is that a test score is called uncertain when it at best indicates two out of three patients correctly. This criterion is expressed as odds of the target disease with a default of 2, or a predictive value of .667 (odds and predictive values are easily calculated from each other: _PV / (1 - PV = Odds_, therefore .667/(1 - .667) = 2). As a default, all test scores that have odds between 2 and .5 are called uncertain or a predictive value between .333 and .667.  
+Because individual test scores are not reliable, the test reliability is used to smooth the distribution by calculating the range of scores for which a running mean of the densities are calculated. This provides a natural way of smoothing these test scores. More heavier smoothing is applied when the test is more unreliable.
 
-As
-the software for these methods is not generally available, two functions (TG.ROC and greyzone)
-have been added to the UncertainInterval package from version 0.5 onwards. These two methods
-are also trichotomization methods but differ from the UncertainInterval methods. Both
-methods are based on dichotomous operation characteristics for all possible cutoff-scores of
-the test. The resulting middle section of the trichotomization (called intermediate or greyzone)
-often overlaps the interval of uncertain test scores but is not necessarily related to the
-optimal dichotomous cutoff score or to equality of densities and can have different properties.
-These differences are discussed in Landsheer (2018).
+# Alternative trichomization methods
+Two other methods for trichotomization have been proposed earlier: TG.ROC and greyzone. They have been added to the UncertainInterval package from version 0.5 onwards. These two methods are also trichotomization methods but differ from the UncertainInterval methods. Both methods are based on dichotomous operation characteristics for all possible cutoff-scores of the test. The resulting middle section of the trichotomization (called intermediate or greyzone) often overlaps the interval of uncertain test scores but is not necessarily related to the optimal dichotomous cutoff score or to the point of intersection where densities are equal and can have deviating properties. These differences are discussed in Landsheer (2018).
