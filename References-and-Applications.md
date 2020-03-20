@@ -3,7 +3,7 @@
 * Landsheer, J. A. (2018). The clinical relevance of methods for handling inconclusive medical test results: quantification of uncertainty in medical decision-making and screening. Diagnostics, 8(2), 32. https://doi.org/10.3390/diagnostics8020032  
 * Landsheer, J. A. (2020). Impact of the Prevalence of Cognitive Impairment on the Accuracy of the Montreal Cognitive Assessment: The Advantage of Using two MoCA Thresholds to Identify Error-prone Test Scores. Alzheimer Disease & Associated Disorders. https://doi.org/10.1097/WAD.0000000000000365   
 
-#  UncertainInterval packages (with hands-on vignettes) on CRAN
+#  UncertainInterval package (with hands-on vignettes) on CRAN
 https://cran.r-project.org/web/packages/UncertainInterval/index.html  
 
 # Applications  
