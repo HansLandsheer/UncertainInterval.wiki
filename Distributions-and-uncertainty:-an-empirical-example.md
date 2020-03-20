@@ -12,7 +12,8 @@ data(synthdata_NACC)
 df = na.omit(data.frame(ref.1=synthdata_NACC$ref.1, MOCATOTS.1=synthdata_NACC$MOCATOTS.1))
 x = barplotMD(df$ref.1, df$MOCATOTS.1, plot='densities')
 get.intersection(df$ref.1, df$MOCATOTS.1)
-segments(x0=(x[2,23+1]+x[1,24+1])/2, y0=0, y1=.12, col='red') # draw a red line at the point of intersection
+# draw a red line at the point of intersection
+segments(x0=(x[2,23+1]+x[1,24+1])/2, y0=0, y1=.12, col='red') 
 # offset by 1, because the first score is 0
 ```
 ![Moca dens](https://user-images.githubusercontent.com/37114265/76855164-da751500-6850-11ea-83ba-29de58ef7d05.jpeg)    
