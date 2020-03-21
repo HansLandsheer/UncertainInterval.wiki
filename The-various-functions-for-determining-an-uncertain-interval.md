@@ -1,6 +1,6 @@
 From 2016 onward I have worked on this project. In this time period some insights have changed, although the basic ideas have remained the same. On this page I explain the differences between the various methods.
 
-# Usual single cut-point procedures
+# [Usual single cut-point procedures](https://ncss-wpengine.netdna-ssl.com/wp-content/themes/ncss/pdf/Procedures/NCSS/One_ROC_Curve_and_Cutoff_Analysis.pdf)
 Most medical tests or bio-markers are created and validated for distinguishing patients with a targeted disease or condition from patients who do not have that disease or condition.  
 
 Commonly, two normative groups are used: a group of patients who have the disease and a group of patients who does not. The distinction between the two groups is made with a reference measurement, often called the '[gold standard](https://en.wikipedia.org/wiki/Gold_standard_(test))'. For these two groups, a single cut-point is determined: when higher scores indicate the presence of the disease, patients with a higher score receive a positive classification (for the probable presence of the disease) and patients with a lower score receive a negative classification (for the probable absence of the disease). Of course, this is reversed when lower test results  indicate the presence of the disease.   
