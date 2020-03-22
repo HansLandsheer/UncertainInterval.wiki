@@ -16,6 +16,9 @@ Medical decisions are rarely based on a single test and one may prefer to read "
 There may also be situations in which the acceptance of a large amount of uncertainty is acceptable:
 * When a condition is very serious
 * and effective treatment is available to alleviate the condition sufficiently
-* and the treatment has little or no harmful side effects, even when applied to a patient with a false positive classification   
-then making classification errors has few consequences and a strong suspicion of the presence of the medical condition may be sufficient.
+* and the treatment has little or no harmful side effects, even when applied to a patient with a false positive classification  
+
+then making classification errors has few consequences and a strong suspicion of the presence of the medical condition may be sufficient. Even in that case it is relevant to know whether the decision is made on an inconclusive outcome, as it may allow for greater alertness that possibly there is another reason for the symptoms for which the applied treatment is not effective.  
+
+
  
