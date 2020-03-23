@@ -1,4 +1,4 @@
-Reading order
+Basic ideas
 
 * [Home](https://github.com/HansLandsheer/UncertainInterval/wiki)  
 * [A simplified decision problem and uncertainty](https://github.com/HansLandsheer/UncertainInterval/wiki/A-simplified-decision-problem-and-uncertainty)  
