@@ -49,18 +49,21 @@ ui.n = as.numeric(strsplit(ui, split = "-")[[1]])
 segments(x0=(x[2,ui.n[1]]+x[1,ui.n[1]+1])/2, y0=0, y1=.12, col='blue')
 segments(x0=(x[2,ui.n[2]+1]+x[1,ui.n[2]+2])/2, y0=0, y1=.12, col='blue')
 ```
+![Moca2](https://user-images.githubusercontent.com/37114265/77646248-71825100-6f64-11ea-8b43-c0b47c7b6edf.jpeg)  
 
 The interval of uncertain test scores is 22-25. We show this with two blue lines. The lower limit is therefore drawn between test scores 21 and 22 and the upper limit is drawn between test scores 25 and 26. Scores lower than 22 are used for a positive classification and test scores higher than 25 are used for a negative classification, while test scores from 22 to 25 are considered to be too uncertain to warrant a classification.
 
-Another way to visualize the data is to make a frequency plot. This shows the exact frequencies of the sample for each score.
+Another way to visualize the data is to make a frequency plot. This shows the exact frequencies of the two samples for each test score.
 ```{r}
 barplotMD(df$ref.1, df$MOCATOTS.1, plot='frequencies')
 ```
+![Moca3](https://user-images.githubusercontent.com/37114265/77646707-5b28c500-6f65-11ea-99be-e258ccc788b0.jpeg)  
 
 The `plotMD` function offers the possibility to plot ordinal data as well. This plot also shows the kernel densities of the two distributions and their point of intersection and the point of intersection. It is easy to add lines with the standard function 'abline' as in this plot the x-axis conforms to the scale of the MoCA scores.
 ```{r}
 plotMD(df$ref.1, df$MOCATOTS.1, model="ordinal")
 abline(v=ui.n, col='blue')
 ```
+![Moca4](https://user-images.githubusercontent.com/37114265/77646838-9c20d980-6f65-11ea-9ba5-ef02c7dd56a0.jpeg)
 
-Perhaps it is in this plot more easy to see the overlap between the two distributions.
+Perhaps it is in this plot more easy to see the overlap between the two distributions. Please note that the uncertain interval includes the scores 22 and 25.
