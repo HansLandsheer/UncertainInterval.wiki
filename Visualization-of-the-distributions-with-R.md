@@ -3,7 +3,7 @@ On this page, several visualization methods from the UncertainInterval package a
 First, we start with the visualization of Montreal Cognitive Assessment (MoCA) data. The MoCA is one of the best instruments to assess the possible presence of cognitive impairment (CI). The UncertainInterval package offers a synthetic dataset that is based on real data and that offers similar statistical outcomes as the real dataset.  
 > If you want to study the real data, you can submit a new request for the original data to the National Alzheimer’s Coordinating Center (NACC). The user of the data may either get a new file or request a file using the specifications of the original data file (https://www.alz.washington.edu/). Results of the real data are presented in Landsheer (https://doi.org/10.1097/WAD.0000000000000365).
 
-## Visualize the data
+## Visualize ordinal data
 For any dataset, it is a good idea to study the data visually. The UncertainInterval package offers several possibilities for visualizing of the data of the two groups, patients with and without the impairment. The MoCA test offers 31 different test scores (from 0 to 30) with lower scores indicating stronger impairment.  
 > To keep it simple, we use in the examples list wise deletion of missing values. In many cases [multiple imputation] (https://uvastatlab.github.io/2019/05/01/getting-started-with-multiple-imputation-in-r/) is often a better, but more complex way to deal with missing values.
 
@@ -66,4 +66,4 @@ abline(v=ui.n, col='blue')
 ```
 ![Moca4](https://user-images.githubusercontent.com/37114265/77646838-9c20d980-6f65-11ea-9ba5-ef02c7dd56a0.jpeg)
 
-Perhaps it is in this plot more easy to see the overlap between the two distributions. Please note that the uncertain interval includes the scores 22 and 25.
+Perhaps it is in this plot more easy to see the overlap between the two distributions. Please note that the uncertain interval includes the scores 22 and 25. The `plotMD` function is suited for continuous scores as well and can also draw binormal distributions.
