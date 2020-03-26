@@ -11,4 +11,4 @@
 
 **Hands-down introduction **
 
-* [Visualization of the distributions]https://github.com/HansLandsheer/UncertainInterval/wiki/Visualization-of-the-distributions-with-R
+* [Visualization of the distributions](https://github.com/HansLandsheer/UncertainInterval/wiki/Visualization-of-the-distributions-with-R)
