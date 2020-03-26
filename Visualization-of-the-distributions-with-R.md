@@ -1,7 +1,7 @@
 On this page, several visualization methods from the UncertainInterval package are demonstrated. 
 
 First, we start with the visualization of Montreal Cognitive Assessment (MoCA) data. The MoCA is one of the best instruments to assess the possible presence of cognitive impairment (CI). The UncertainInterval package offers a synthetic dataset that is based on real data and that offers similar statistical outcomes as the real dataset.  
-> If you want to study the real data, you can submit a new request for the original data to the NACC. The user of the data may either get a new file or request a file using the specifications of the original data file (https://www.alz.washington.edu/).
+> If you want to study the real data, you can submit a new request for the original data to the NACC. The user of the data may either get a new file or request a file using the specifications of the original data file (https://www.alz.washington.edu/). Results of the real data are presented in Landsheer (https://doi.org/10.1097/WAD.0000000000000365).
 
 ## Visualize the data
 For any dataset, it is a good idea to study the data visually. The UncertainInterval package offers several possibilities for visualizing of the data of the two groups, patients with and without the impairment. The MoCA test offers 31 different test scores (from 0 to 30) with lower scores indicating stronger impairment.  
