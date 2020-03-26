@@ -9,6 +9,6 @@
 * [The various functions for determining an uncertain interval](https://github.com/HansLandsheer/UncertainInterval/wiki/The-various-functions-for-determining-an-uncertain-interval)  
 * [References and Applications](https://github.com/HansLandsheer/UncertainInterval/wiki/References-and-Applications)  
 
-**Hands-down introduction **
+**Hands-down introduction**
 
 * [Visualization of the distributions](https://github.com/HansLandsheer/UncertainInterval/wiki/Visualization-of-the-distributions-with-R)
