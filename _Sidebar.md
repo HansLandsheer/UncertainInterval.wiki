@@ -1,4 +1,4 @@
-Basic ideas
+**Basic ideas**
 
 * [Home](https://github.com/HansLandsheer/UncertainInterval/wiki)  
 * [A simplified decision problem and uncertainty](https://github.com/HansLandsheer/UncertainInterval/wiki/A-simplified-decision-problem-and-uncertainty)  
@@ -8,3 +8,7 @@ Basic ideas
 * [Uncertainty, Costs and Benefits](https://github.com/HansLandsheer/UncertainInterval/wiki/Uncertainty,-Costs-and-Benefits)
 * [The various functions for determining an uncertain interval](https://github.com/HansLandsheer/UncertainInterval/wiki/The-various-functions-for-determining-an-uncertain-interval)  
 * [References and Applications](https://github.com/HansLandsheer/UncertainInterval/wiki/References-and-Applications)  
+
+**Hands-down introduction **
+
+* [Visualization of the distributions]https://github.com/HansLandsheer/UncertainInterval/wiki/Visualization-of-the-distributions-with-R
