@@ -12,3 +12,4 @@
 **Hands-down introduction**
 
 * [Visualization of the distributions](https://github.com/HansLandsheer/UncertainInterval/wiki/Visualization-of-the-distributions-with-R)
+* [Determination of the uncertain interval of ordinal test scores](https://github.com/HansLandsheer/UncertainInterval/wiki/Determination-of-the-uncertain-interval-of-ordinal-test-scores)
