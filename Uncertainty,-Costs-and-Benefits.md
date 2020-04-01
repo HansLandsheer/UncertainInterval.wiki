@@ -16,7 +16,7 @@ There may also be situations in which the acceptance of a large amount of uncert
 * and effective treatment is available to alleviate the condition sufficiently
 * and the treatment has little or no harmful side effects, even when applied to a patient with a false positive classification  
 
-In that case, making False Positives has few consequences and a strong suspicion of the presence of the medical condition may be sufficient. Even in that case it is relevant to know whether the decision is made on an inconclusive outcome, as it may allow for greater alertness that possibly there is another reason for the symptoms for which the applied treatment may not be effective.  In the common single cut-point methodology this means choosing a high Sensitivity at the cost of Specificity. In the uncertain interval approach, this means that the uncertain interval is also chosen for a positive decision, even though the number of False Positives will increase greatly.
+In that case, making False Positives has few consequences and a strong suspicion of the presence of the medical condition may be sufficient. In the common single cut-point methodology this means choosing a high Sensitivity at the cost of Specificity. In the uncertain interval approach, this means that the uncertain interval is also chosen for a positive decision, even though the number of False Positives will increase greatly. Even when a large number of False Positives are considered acceptable,  it is relevant to know whether the decision is made on an inconclusive outcome, as it may allow for greater alertness that possibly there is another reason for the symptoms for which the applied treatment may not be effective.  
 
 
  
