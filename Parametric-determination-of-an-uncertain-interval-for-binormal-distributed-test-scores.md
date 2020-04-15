@@ -61,3 +61,6 @@ The intersection has been moved somewhat to the left and the uncertain interval 
 Also, a relevant question is whether it would be better to use a somewhat larger uncertain interval, given the weaknesses of the test.
 
 A more detailed analysis can be found in the "Vignette UncertainInterval" ([UI-vignette](https://cran.r-project.org/web/packages/UncertainInterval/vignettes/UI-vignette.html)).
+
+# Other distributions than bi-normal
+In the UncertainInterval package there is also a function that can be applied to estimate an uncertain interval for other distributions than bi-normal: `nlopt.ui.general`. This function can be used for the determination of the population thresholds of an uncertain interval for test scores with a known common continuous distribution. The use of this function is complicated and is not for the faint-hearted. The function may not always find a suitable solution. Also, it requires the knowledge how to estimate the parameters of the distributions. See the examples in the documentation of the function.
