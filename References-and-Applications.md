@@ -8,6 +8,7 @@ https://cran.r-project.org/web/packages/UncertainInterval/index.html
 
 # Data
 * Etzioni R, Pepe M, Longton G, Hu C, Goodman G (1999). Incorporating the time dimension in receiver operating characteristic curves: A case study of prostate cancer. Medical Decision Making 19:242-51.
+* Tosteson AN, & CB Begg (1988). A general regression methodology for ROC curve estimation. Medical Decision Making 8, 204-215
 
 # Applications  
 * Pocar, P., Scarpa, P., Berrini, A., Cagnardi, P., Rizzi, R., & Borromeo, V. (2019). Diagnostic potential of simplified methods for measuring glomerular filtration rate to detect chronic kidney disease in dogs. Journal of veterinary internal medicine, 33(5), 2105-2116. https://doi.org/10.1111/jvim.15573  
