@@ -96,3 +96,4 @@ It is easy to see in figure 3, that the scores of the patients in the uncertain 
 sel = psa2b$tpsa >= res[1] & psa2b$tpsa <= res[2]
 plotMD(psa2b$d[sel], psa2b$tpsa[sel], subtitle='Uncertain Interval PSA Scores')
 ````
+![PSA UI](https://user-images.githubusercontent.com/37114265/79340963-571c1180-7f2b-11ea-901a-3e0c9421f4f6.jpeg)
