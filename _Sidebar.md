@@ -14,3 +14,4 @@
 * [Visualization of the distributions](https://github.com/HansLandsheer/UncertainInterval/wiki/Visualization-of-the-distributions-with-R)
 * [Determination of the uncertain interval of ordinal test scores](https://github.com/HansLandsheer/UncertainInterval/wiki/Determination-of-the-uncertain-interval-of-ordinal-test-scores)
 * [Nonparametric determination of an uncertain interval for continuous test scores](https://github.com/HansLandsheer/UncertainInterval/wiki/Nonparametric-determination-of-an-uncertain-interval-for-continuous-test-scores)
+* [Parametric determination of an uncertain interval for binormal distributed test scores](https://github.com/HansLandsheer/UncertainInterval/wiki/Parametric-determination-of-an-uncertain-interval-for-binormal-distributed-test-scores)
