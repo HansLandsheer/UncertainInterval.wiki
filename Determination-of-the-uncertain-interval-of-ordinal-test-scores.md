@@ -61,7 +61,7 @@ RPV(df$ref.1, df$MOCATOTS.1, reliability = .80)
 ```
 
 
-> In the next version the default of reliability will be set to 1, leaving it to the user to use it or not (and making the error message disappear when reliability is not set). It is recommended to use more smoothing when the reliability is lower.
+> In the next version, default no smoothing is applied, as if test reliability is 1. It is recommended to use more smoothing when the reliability is lower.
 
 ## The 'ui.ordinal' function
 
@@ -120,7 +120,7 @@ quality.threshold(df$ref.1, -df$MOCATOTS.1, -25, -22)
 # pos.likelihood.ratio        concordance 
 # 10.3229336                  0.9257795 
 ```
-Please not that the negation is also applied to the thresholds. Some of the terminology is different:   
+Please note that the negation is also applied to the thresholds. Some of the terminology is different:   
 * correct.classification.rate = MCI.Acc
 * negative.predictive.value = predictive value for the negative MCI class
 * positive.predictive.value = predictive value for the positive MCI class   
