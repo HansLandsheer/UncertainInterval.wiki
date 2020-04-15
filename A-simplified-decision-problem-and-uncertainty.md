@@ -19,7 +19,7 @@ Or as a proportional table:
 | Urn 1  | 0.410 | 0.279 | 0.303 | 0.008  | 1    |
 | Urn 2  | 0.023 | 0.349 | 0.442 | 0.186| 1    |
   
-We use these data to decide whether the presented ball comes from urn 1 or urn 2. We calculate the odds for each color:
+We use these data to decide whether the presented ball comes from urn 1 or urn 2. We calculate the odds of Urn 1 for each color:
 
 Yellow ball: p(Y) = 0.410/0.023 = 25.000  
 Red ball:    p(R) = 0.279/0.349 = 1.1333  
@@ -45,10 +45,12 @@ legend('top', legend=c('Urn 1', 'Urn 2'), fill = c("white", "black"))
 ```
 ![Two Urns](https://user-images.githubusercontent.com/37114265/79370236-9a3dab00-7f52-11ea-8ff3-f20d1f6b5a5d.jpeg)
 
-It is easy to see that the probability that the ball is drawn from Urn 1 is largest when it is a Yellow ball and that the probability that the ball is drawn from Urn 2 is largest it is a Blue ball. It is also easy to see that the probabilities for a Red or a Green ball do not differ much for the two Urns. In other words: the validity of a decision for or against Urn 1 or Urn 2 is low when the decision is based on a draw of a Red or Green ball.   
+It is easy to see that the probability that the ball is drawn from Urn 1 is largest when it is a Yellow ball and that the probability that the ball is drawn from Urn 2 is largest if it is a Blue ball. It is also easy to see that the probabilities for a Red or a Green ball do not differ much for the two Urns. In other words: the validity of a decision for or against Urn 1 or Urn 2 is low when the decision is based on a draw of a Red or Green ball.  A decision based on a Red or Green ball is therefore called uncertain. 
 
 Please note that small differences may be statistically significant in large samples, but here we consider the correctness or validity of the decision, not statistical significance.
 
-Please note that the choice to define uncertainty in this way is arbitrary (but not unreasonable). These odds for uncertainty indicate that for each of the uncertain outcomes we find at best two out of three patients with the disease (odds = 2) or one of three patients without the disease (odds = .5). In other words, finding at best two True Positives against one False Positive, or two True Negatives against one False Negative is considered as insufficient for decisive medical action.  However, this quantification of uncertainty is not cast in concrete: when costs of effective treatment are low and have no serious side effects, we would mind less for False Positives. Similarly, if we have no effective treatment available and there are little consequences for the patient to be diagnosed falsely with the disease, a False Negative would be less important. In all other cases: ignoring the possibility of uncertain test outcomes most often leads to over treatment.
+Please note that the choice to define uncertainty in this way (odds > 2 or odds < .5) is arbitrary (but not unreasonable). These odds for uncertainty indicate that for each of the uncertain outcomes we find at best two out of three patients with the disease (odds = 2) or two of three patients without the disease (odds = .5). In other words, finding at best two True Positives against one False Positive, or two True Negatives against one False Negative is considered as insufficient for decisive medical action.   
+
+However, this quantification of uncertainty is not cast in concrete: when costs of effective treatment are low and have no serious side effects, we would mind less for False Positives. Similarly, if we have no effective treatment available and there are little consequences for the patient to be diagnosed falsely with the disease, a False Negative would be less important. In all other cases: ignoring the possibility of uncertain test outcomes most often leads to over treatment.
 
 These basic ideas are implemented in the RPV function of the UncertainInterval package.
