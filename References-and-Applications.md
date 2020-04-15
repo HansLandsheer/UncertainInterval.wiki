@@ -6,6 +6,9 @@
 #  UncertainInterval package (with hands-on vignettes) on CRAN
 https://cran.r-project.org/web/packages/UncertainInterval/index.html  
 
+# Data
+Etzioni R, Pepe M, Longton G, Hu C, Goodman G (1999). Incorporating the time dimension in receiver operating characteristic curves: A case study of prostate cancer. Medical Decision Making 19:242-51.
+
 # Applications  
 * Pocar, P., Scarpa, P., Berrini, A., Cagnardi, P., Rizzi, R., & Borromeo, V. (2019). Diagnostic potential of simplified methods for measuring glomerular filtration rate to detect chronic kidney disease in dogs. Journal of veterinary internal medicine, 33(5), 2105-2116. https://doi.org/10.1111/jvim.15573  
 * Stojadinovic, M., Vukovic, I., Ivanovic, M., Stojadinovic, M., Milovanovic, D., Pantic, D., & Jankovic, S. (2019). Optimal threshold of the prostate health index in predicting aggressive prostate cancer using predefined cost–benefit ratios and prevalence. International Urology and Nephrology, 1-9. https://doi.org/10.1007/s11255-019-02367-z  
