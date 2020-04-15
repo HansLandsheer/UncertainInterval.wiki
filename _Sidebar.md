@@ -6,7 +6,8 @@
 * [Predictive Values and Standardized Predictive Values and uncertainty](https://github.com/HansLandsheer/UncertainInterval/wiki/Predictive-Values-and-Standardized-Predictive-Values-and-uncertainty) 
 * [Usefulness and limitations of Sensitivity and Specificity](https://github.com/HansLandsheer/UncertainInterval/wiki/Usefulness-and-limitations-of-Sensitivity-and-Specificity) 
 * [Uncertainty, Costs and Benefits](https://github.com/HansLandsheer/UncertainInterval/wiki/Uncertainty,-Costs-and-Benefits)
-* [The various functions for determining an uncertain interval](https://github.com/HansLandsheer/UncertainInterval/wiki/The-various-functions-for-determining-an-uncertain-interval)  
+* [The various functions for determining an uncertain interval](https://github.com/HansLandsheer/UncertainInterval/wiki/The-various-functions-for-determining-an-uncertain-interval) 
+* [Glossary](https://github.com/HansLandsheer/UncertainInterval/wiki/Glossary)
 * [References and Applications](https://github.com/HansLandsheer/UncertainInterval/wiki/References-and-Applications)  
 
 **Hands-down introduction**
