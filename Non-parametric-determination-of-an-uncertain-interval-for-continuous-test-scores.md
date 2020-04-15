@@ -1,0 +1,1 @@
+As an example we use a file of the PSA bio-marker for the identification of prostate cancer (Etzioni R, Pepe M, Longton G, Hu C, Goodman G, 1999). First we show the mixed densities of patients with and without the disease:
