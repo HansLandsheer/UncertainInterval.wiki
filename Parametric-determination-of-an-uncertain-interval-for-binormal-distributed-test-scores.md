@@ -21,7 +21,7 @@ par(mfrow=c(1,1))
 
 The Box-Cox transformation limits skewness of the data by applying a power transformation. This transformation maintains the rank order of the data, but changes its distribution. The method searches for the power transformation that results in the lowest variance. The intention of the method is to transform the data to a shape that is more similar to a normal distribution. There is no guarantee, but the two qq plots above show that a reasonable approximation of normal distributions is reached. The qqPlot function reports the cases that are outliers, both for the patients without prostate cancer (psa2b$d==0) and for the patients with prostate cancer (psa2b$d==1). Clearly, the transformation does not solve all problems with outliers.    
 
-The next figure shows how the data are approximated using a bi-normal model and the result for the uncertain interval when applying the bi-normal model with the `ui.binormal` function.
+The next figure shows how the data are approximated using a bi-normal model and the result for the uncertain interval when applying the bi-normal model with the `ui.binormal` function. The red lines show the uncertain interval.
 ````{r}
 plotMD(psa2b$d, t_tpsa, model='binormal', position.legend = 'topleft')
 (res1=ui.binormal(psa2b$d, t_tpsa))
@@ -45,3 +45,19 @@ plotMD(psa2b$d, t_tpsa, model='binormal', position.legend = 'topleft')
 #> 0.6318927 1.0991342
 abline(v=res1$solution, col= 'red')
 ````
+![norm PSA](https://user-images.githubusercontent.com/37114265/79351052-7e2d1000-7f38-11ea-9298-3b2a97eb423f.jpeg)
+It is easy to see that the outliers in the lower tail are problematic: low scores < -3 indicate both a patient and a non-patient. These extreme scores in the sample also influence the estimates of the bi-normal distributions somewhat. Leaving out these extreme values may improve the normalization and the estimates. This is not demonstrated here, but it is easy to apply such an improvement.
+
+A relevant question is how these estimates using the bi-normal model compare to the estimates obtained with the `ui.nonpar` function. Converting the normalized to straight PSA values is not difficult:
+````{r}
+invBoxCox <- function(x, lambda)
+  if (lambda == 0) exp(x) else (lambda*x + 1)^(1/lambda)
+invBoxCox(c(res1$intersection, res1$solution), p1$roundlam)
+#                 L        U 
+# 2.544410 1.955678 3.402414
+````
+The intersection has been moved somewhat to the left and the uncertain interval is somewhat smaller. The difference between the `ui.nonpar` function and the `ui.binormal` function is that the first function searches for the best solution for the sample, while the second function offers a perfect solution for the estimated normal distributions.
+
+Also, a relevant question is whether it would be better to use a somewhat larger uncertain interval, given the weaknesses of the test.
+
+A more detailed analysis can be found in the "Vignette UncertainInterval" ([UI-vignette](https://cran.r-project.org/web/packages/UncertainInterval/vignettes/UI-vignette.html)).
