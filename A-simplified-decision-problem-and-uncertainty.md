@@ -4,7 +4,7 @@ Given an outcome on a test or biomarker, does that outcome indicate the presence
 For example: we have a test for the presence of of metastatic disease to the liver. The test has 4 different values (1 to 4), and the outcome of the test for a patient is 3. Does the test outcome of 3 indicate the possible presence of metastatic disease to the liver or not? See for a comparable medical dataset tostbegg2 in the UncertainInterval package: Hepatic metastasis ultrasound study - Tosteston & Begg (96 patients).
 
 Let us simplify the problem:
-Let's have two urns. There is one ball presented to you and you have to decide from which urn this ball originates. You have not seen from which urn the ball is drawn and do not know the exact content of each urn. (The drawn ball is the test outcome, urn 1 is the population of healthy patients and urn 2 is the population of patients with the disease. The decision question is: Do we have a patient form the healthy population (urn 1) or from the population of patients with the disease (urn 2)).
+Let's have two urns. There is one ball presented to you and you have to decide from which urn this ball originates. You have not seen from which urn the ball is drawn and do not know the exact content of each urn. (The drawn ball is the test outcome, urn 1 is the population of healthy patients and urn 2 is the population of patients with the disease. The decision question is: Do we have a patient drawn from the healthy population (urn 1) or drawn from the population of patients with the disease (urn 2)).
 
 But luckily you know from a previous norm study of a large sample the distributions of the balls commonly found in these urns:
 
@@ -39,11 +39,11 @@ Urn1	0.410	0.279	0.303	0.008
 Urn2	0.023	0.349	0.442	0.186")
 t2 = as.matrix(t1)
 
-barplot(t2,beside=T,ylim=c(0,.5),xlab="Ball Color",ylab="Frequency",
+barplot(t2,beside=T,ylim=c(0,.5),xlab="Ball Color",ylab="Density",
         col=c('white', 'black'),axis.lty="solid")
 legend('top', legend=c('Urn 1', 'Urn 2'), fill = c("white", "black"))
 ```
-![Two Urns](https://user-images.githubusercontent.com/37114265/76705586-80a20d00-66e1-11ea-9a53-1cddc56d217e.jpeg)
+![Two Urns](https://user-images.githubusercontent.com/37114265/79370236-9a3dab00-7f52-11ea-8ff3-f20d1f6b5a5d.jpeg)
 
 It is easy to see that the probability that the ball is drawn from Urn 1 is largest when it is a Yellow ball and that the probability that the ball is drawn from Urn 2 is largest it is a Blue ball. It is also easy to see that the probabilities for a Red or a Green ball do not differ much for the two Urns. In other words: the validity of a decision for or against Urn 1 or Urn 2 is low when the decision is based on a draw of a Red or Green ball.   
 
