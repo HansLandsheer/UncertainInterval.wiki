@@ -1,4 +1,4 @@
-Some of the quality indices, especially sensitivity (Se) and specificity (Sp) that are commonly used for tests and bio-markers are developed for a single, dichotomous threshold. In the UncertainInterval package, some are calculated and used differently. This glossary tries to indicate these differences.  
+Some of the quality indices, especially sensitivity (Se) and specificity (Sp) that are commonly used for tests and bio-markers are developed for a single, dichotomous threshold. In the UncertainInterval package, sometimes sensitivity and specificity are calculated and used differently. This glossary tries to indicate these differences.  
 
 In general, the prefix MCI is used when a statistic is calculated for the test scores that are used for a positive or negative classification. The prefix UI is used when the statistic is applied to the test scores in the uncertain interval.
 
