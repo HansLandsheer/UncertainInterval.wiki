@@ -4,7 +4,7 @@ The plot below (Figure 1) shows the results of a large dataset of patients with 
   > Note: As an example we use a synthetic dataset of 6670 observations based on the dataset collected by the University of Washington’s National Alzheimer’s Coordinating Center (NACC). Researchers who want to use these data for other than illustrative purposes are kindly requested to submit a new request for the original data to the NACC (https://www.alz.washington.edu/). The synthetic data provide similar statistical results, but differ for individuals. Results of the real data are presented in Landsheer (https://doi.org/10.1097/WAD.0000000000000365).
 
 
-```{R}
+```{r}
 # Code to generate Figure 1
 library(UncertainInterval)
 data(synthdata_NACC)
